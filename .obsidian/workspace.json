@@ -1,0 +1,194 @@
+{
+  "main": {
+    "id": "fad585b472704726",
+    "type": "split",
+    "children": [
+      {
+        "id": "17dcdd4c3624664c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cc5952f984a9730c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "24_Модуль 2. Frontend. 4. Формы.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "24_Модуль 2. Frontend. 4. Формы"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9c125a79ed39ef7b",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2bfa20f0a50d7d9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "61688d6d07b7c64f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "293a73ff17d8a51c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "92bfc7c84567b35a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "98ac113c1878de68",
+    "type": "split",
+    "children": [
+      {
+        "id": "21d4153769bb8751",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "09eec5e814b0fa45",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "d620235253baff13",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c8da96ea38b6fbd8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "87ea3464c16643ce",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "cc5952f984a9730c",
+  "lastOpenFiles": [
+    "attachments/24/Множество полей формы.txt.mhtml",
+    "attachments/24/Работа с &lt;select&gt;.txt.mhtml",
+    "attachments/24/Библиотека React Select.txt.mhtml",
+    "attachments/24/Валидация полей формы.txt.mhtml",
+    "attachments/24/Yup.txt.mhtml",
+    "attachments/24/useRef().txt.mhtml",
+    "attachments/24/React Hook Form.txt.mhtml",
+    "attachments/24/React Hook Form вместе с Yup.txt.mhtml",
+    "attachments/24/Задание #1.mhtml",
+    "attachments/24/Контролируемые и неконтролируемые поля.txt.mhtml",
+    "attachments/24/Валидация полей формы.mhtml",
+    "24.md",
+    "24_Модуль 2. Frontend. 4. Формы.md",
+    "attachments/24/Задание #1_files/default_profile_50.png",
+    "attachments/24/Задание #1_files/notifications_button_small.png",
+    "attachments/24/Задание #1_files/cms.png",
+    "attachments/24/Задание #1_files/teach_active.png",
+    "attachments/24/Задание #1_files/notifications.png",
+    "attachments/24/Задание #1_files/sales.png",
+    "attachments/24/Задание #1_files/zip-icon-48x48.png",
+    "attachments/24/Задание #1_files/chatium.png",
+    "attachments/24/Задание #1_files/c7ef9324-44c5-49b8-aa73-803390d12668.jpg",
+    "attachments/24/Задание #1_files/a6f58d7a-4a54-4566-b332-04dd52e66a38.jpg"
+  ]
+}
