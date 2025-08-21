@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "24_Модуль 2. Frontend. 4. Формы"
             }
+          },
+          {
+            "id": "9bf1c470564a12ba",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.9.10"
+              },
+              "icon": "lucide-book-up",
+              "title": "примечания к выпуску 1.9.10"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -157,6 +170,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Создать новую базу": false,
       "switcher:Меню быстрого перехода": false,
       "graph:Граф": false,
       "canvas:Создать новый холст": false,
@@ -165,30 +179,53 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "cc5952f984a9730c",
+  "active": "9bf1c470564a12ba",
   "lastOpenFiles": [
-    "attachments/24/Множество полей формы.txt.mhtml",
-    "attachments/24/Работа с &lt;select&gt;.txt.mhtml",
-    "attachments/24/Библиотека React Select.txt.mhtml",
-    "attachments/24/Валидация полей формы.txt.mhtml",
-    "attachments/24/Yup.txt.mhtml",
-    "attachments/24/useRef().txt.mhtml",
-    "attachments/24/React Hook Form.txt.mhtml",
-    "attachments/24/React Hook Form вместе с Yup.txt.mhtml",
-    "attachments/24/Задание #1.mhtml",
-    "attachments/24/Контролируемые и неконтролируемые поля.txt.mhtml",
-    "attachments/24/Валидация полей формы.mhtml",
-    "24.md",
-    "24_Модуль 2. Frontend. 4. Формы.md",
-    "attachments/24/Задание #1_files/default_profile_50.png",
-    "attachments/24/Задание #1_files/notifications_button_small.png",
-    "attachments/24/Задание #1_files/cms.png",
-    "attachments/24/Задание #1_files/teach_active.png",
-    "attachments/24/Задание #1_files/notifications.png",
-    "attachments/24/Задание #1_files/sales.png",
-    "attachments/24/Задание #1_files/zip-icon-48x48.png",
-    "attachments/24/Задание #1_files/chatium.png",
-    "attachments/24/Задание #1_files/c7ef9324-44c5-49b8-aa73-803390d12668.jpg",
-    "attachments/24/Задание #1_files/a6f58d7a-4a54-4566-b332-04dd52e66a38.jpg"
+    "Codes/M2_practic/result-blog/node_modules/@vitejs/plugin-react-swc/refresh-runtime.js",
+    "Codes/M2_practic/result-blog/node_modules/eslint/package.json",
+    "Codes/M2_practic/result-blog/dist/index.html",
+    "Codes/M2_practic/result-blog/dist/assets/index-DNBecwjR.js",
+    "Codes/M2_practic/result-blog/dist/assets/index-B_yWoapY.css",
+    "Codes/M2_practic/result-blog/dist/assets",
+    "Codes/M2_practic/result-blog/dist/vite.svg",
+    "Codes/M2_practic/result-blog/dist",
+    "Codes/M2_practic/result-blog/node_modules/tslib/modules/package.json",
+    "Codes/M2_practic/result-blog/node_modules/tslib/modules/index.d.ts",
+    "Codes/M2_practic/result-blog/node_modules/tslib/modules/index.js",
+    "Codes/M2_practic/result-blog/node_modules/tslib/tslib.js",
+    "Codes/M2_practic/result-blog/node_modules/tslib/SECURITY.md",
+    "Codes/M2_practic/result-blog/node_modules/tslib/README.md",
+    "Codes/M2_practic/result-blog/src/fonts/font-awesome/fontawesome-webfont.svg",
+    "Codes/M2_practic/result-blog/node_modules/camelize/README.md",
+    "Codes/M2_practic/result-blog/node_modules/camelize/CHANGELOG.md",
+    "Codes/M2_practic/result-blog/src/fonts/fontawesome/fontawesome-webfont.svg",
+    "Codes/M2_practic/result-blog/src/fonts/fontawesome-webfont.svg",
+    "Codes/M2_practic/result-blog/node_modules/react-redux/README.md",
+    "Codes/M2_practic/result-blog/node_modules/react-redux/LICENSE.md",
+    "Codes/M2_practic/result-blog/node_modules/redux-thunk/README.md",
+    "Codes/M2_practic/result-blog/node_modules/redux-thunk/LICENSE.md",
+    "Codes/M2_practic/result-blog/node_modules/redux/README.md",
+    "Codes/M2_practic/result-blog/node_modules/redux/LICENSE.md",
+    "Codes/M2_practic/result-blog/node_modules/react-router/README.md",
+    "Codes/M2_practic/result-blog/node_modules/react-router/LICENSE.md",
+    "Codes/M2_practic/result-blog/node_modules/react-router/CHANGELOG.md",
+    "Codes/M2_practic/result-blog/node_modules/set-cookie-parser/README.md",
+    "Codes/M2_practic/result-blog/node_modules/yup/README.md",
+    "Codes/M2_practic/result-blog/node_modules/yup/LICENSE.md",
+    "Codes/M2_practic/result-blog/node_modules/tiny-case/README.md",
+    "Codes/M2_practic/result-blog/node_modules/type-fest/readme.md",
+    "Codes/M2_practic/result-blog/node_modules/prop-types/README.md",
+    "Codes/M2_practic/result-blog/node_modules/js-tokens/README.md",
+    "Codes/M2_practic/result-blog/node_modules/js-tokens/CHANGELOG.md",
+    "Codes/M2_practic/result-blog/node_modules/react-is/README.md",
+    "Codes/M2_practic/result-blog/node_modules/loose-envify/README.md",
+    "Codes/M2_practic/result-blog/node_modules/object-assign/readme.md",
+    "Codes/M2_practic/result-blog/node_modules/@emotion/unitless/README.md",
+    "Codes/M2_practic/result-blog/src/assets/react.svg",
+    "Codes/M2_practic/result-blog/public/vite.svg",
+    "Codes/M2_4/m2_4_task1/public/vite.svg",
+    "Codes/M2_4/m2_4_task1/src/assets/react.svg",
+    "Codes/M2_4/m2_4_task1/node_modules/@gravity-ui/icons/svgs/xmark-shape.svg",
+    "Codes/M2_4/m2_4_task1/node_modules/@gravity-ui/icons/svgs/xmark.svg"
   ]
 }
